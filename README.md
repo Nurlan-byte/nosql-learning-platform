@@ -11,7 +11,7 @@ Students take courses, read lessons and send assignments. Instructors publish co
 | --- | --- |
 | `students` | student profiles |
 | `instructors` | instructor profiles |
-| `courses` | one course in one trimester, with modules, lessons and assignments |
+| `courses` | one section of a course in one trimester, with modules, lessons and assignments |
 | `enrollments` | a student in a course, with progress and points |
 | `submissions` | work of a student for one assignment, up to 3 attempts, with the grade |
 
