@@ -1,0 +1,15 @@
+{
+  "name": "nosql-learning-platform",
+  "version": "1.0.0",
+  "description": "Learning platform on MongoDB: dashboard and lesson progress",
+  "private": true,
+  "scripts": {
+    "start": "node --env-file=../.env src/index.js"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "mongodb": "^7.5.0"
+  }
+}
