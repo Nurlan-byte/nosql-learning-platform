@@ -1,0 +1,124 @@
+{
+  "_id": {
+    "$oid": "66f1a0000000000000000c01"
+  },
+  "code": "DBN2217",
+  "title": "Advanced Databases (NoSQL)",
+  "term": {
+    "year": 2026,
+    "trimester": 2
+  },
+  "department": "Computer Engineering",
+  "credits": 5,
+  "language": "en",
+  "instructor": {
+    "instructorId": {
+      "$oid": "66f1a0000000000000000b01"
+    },
+    "fullName": "Marat Ospanov"
+  },
+  "status": "running",
+  "capacity": 120,
+  "enrolledCount": 87,
+  "lessonCount": 6,
+  "modules": [
+    {
+      "moduleNo": 1,
+      "title": "Introduction to NoSQL",
+      "lessons": [
+        {
+          "lessonId": {
+            "$oid": "66f1a000000000000000d001"
+          },
+          "title": "Why NoSQL appeared",
+          "type": "video",
+          "durationMin": 25
+        },
+        {
+          "lessonId": {
+            "$oid": "66f1a000000000000000d002"
+          },
+          "title": "CAP theorem in practice",
+          "type": "reading",
+          "durationMin": 15
+        }
+      ]
+    },
+    {
+      "moduleNo": 2,
+      "title": "JSON and BSON",
+      "lessons": [
+        {
+          "lessonId": {
+            "$oid": "66f1a000000000000000d003"
+          },
+          "title": "BSON types",
+          "type": "video",
+          "durationMin": 30
+        },
+        {
+          "lessonId": {
+            "$oid": "66f1a000000000000000d004"
+          },
+          "title": "Importing data with mongoimport",
+          "type": "practice",
+          "durationMin": 45
+        }
+      ]
+    },
+    {
+      "moduleNo": 3,
+      "title": "Data modeling",
+      "lessons": [
+        {
+          "lessonId": {
+            "$oid": "66f1a000000000000000d005"
+          },
+          "title": "Embedding and referencing",
+          "type": "video",
+          "durationMin": 35
+        },
+        {
+          "lessonId": {
+            "$oid": "66f1a000000000000000d006"
+          },
+          "title": "Modeling check-up",
+          "type": "quiz",
+          "durationMin": 20
+        }
+      ]
+    }
+  ],
+  "assignments": [
+    {
+      "assignmentId": {
+        "$oid": "66f1a000000000000000c101"
+      },
+      "title": "CRUD on a restaurant data set",
+      "description": "Import the data set and answer ten questions with find().",
+      "maxPoints": 100,
+      "maxAttempts": 3,
+      "dueAt": {
+        "$date": "2026-12-20T18:59:00Z"
+      }
+    },
+    {
+      "assignmentId": {
+        "$oid": "66f1a000000000000000c102"
+      },
+      "title": "Data model of a small shop",
+      "description": "Design the collections and explain every relationship.",
+      "maxPoints": 100,
+      "maxAttempts": 2,
+      "dueAt": {
+        "$date": "2027-01-10T18:59:00Z"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-11-16T04:20:00Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-14T09:05:00Z"
+  }
+}

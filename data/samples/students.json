@@ -1,0 +1,15 @@
+{
+  "_id": {
+    "$oid": "66f1a0000000000000000a01"
+  },
+  "studentNumber": "250417",
+  "fullName": "Dana Serikova",
+  "email": "250417@uni.example",
+  "group": "SE-2526",
+  "programme": "Software Engineering",
+  "yearOfStudy": 2,
+  "status": "active",
+  "createdAt": {
+    "$date": "2026-08-25T05:10:00Z"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "_id": {
+    "$oid": "66f1a0000000000000000e01"
+  },
+  "student": {
+    "studentId": {
+      "$oid": "66f1a0000000000000000a01"
+    },
+    "fullName": "Dana Serikova",
+    "group": "SE-2526"
+  },
+  "course": {
+    "courseId": {
+      "$oid": "66f1a0000000000000000c01"
+    },
+    "code": "DBN2217",
+    "title": "Advanced Databases (NoSQL)",
+    "term": {
+      "year": 2026,
+      "trimester": 2
+    },
+    "instructorName": "Marat Ospanov",
+    "lessonCount": 6
+  },
+  "status": "active",
+  "enrolledAt": {
+    "$date": "2026-11-27T04:02:11Z"
+  },
+  "progress": {
+    "completedLessonIds": [
+      {
+        "$oid": "66f1a000000000000000d001"
+      },
+      {
+        "$oid": "66f1a000000000000000d002"
+      },
+      {
+        "$oid": "66f1a000000000000000d003"
+      },
+      {
+        "$oid": "66f1a000000000000000d004"
+      }
+    ],
+    "completedCount": 4,
+    "lastActivityAt": {
+      "$date": "2026-12-29T13:41:00Z"
+    }
+  },
+  "grades": {
+    "gradedCount": 1,
+    "pointsEarned": 88,
+    "pointsPossible": 100
+  }
+}

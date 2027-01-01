@@ -1,0 +1,67 @@
+{
+  "_id": {
+    "$oid": "66f1a0000000000000000f01"
+  },
+  "courseId": {
+    "$oid": "66f1a0000000000000000c01"
+  },
+  "assignment": {
+    "assignmentId": {
+      "$oid": "66f1a000000000000000c101"
+    },
+    "title": "CRUD on a restaurant data set",
+    "maxPoints": 100
+  },
+  "student": {
+    "studentId": {
+      "$oid": "66f1a0000000000000000a01"
+    },
+    "fullName": "Dana Serikova",
+    "group": "SE-2526"
+  },
+  "status": "graded",
+  "attemptCount": 2,
+  "attempts": [
+    {
+      "submittedAt": {
+        "$date": "2026-12-19T14:22:10Z"
+      },
+      "isLate": false,
+      "comment": "First version, task 9 is missing.",
+      "files": [
+        {
+          "fileName": "crud_serikova.js",
+          "url": "https://files.uni.example/s/8f21c.js",
+          "sizeKb": 6
+        }
+      ]
+    },
+    {
+      "submittedAt": {
+        "$date": "2026-12-20T16:05:43Z"
+      },
+      "isLate": false,
+      "comment": "Added task 9.",
+      "files": [
+        {
+          "fileName": "crud_serikova_v2.js",
+          "url": "https://files.uni.example/s/91b07.js",
+          "sizeKb": 7
+        }
+      ]
+    }
+  ],
+  "lastSubmittedAt": {
+    "$date": "2026-12-20T16:05:43Z"
+  },
+  "grade": {
+    "points": 88,
+    "feedback": "Good work. Task 7 returns extra fields, use a projection.",
+    "gradedBy": {
+      "$oid": "66f1a0000000000000000b01"
+    },
+    "gradedAt": {
+      "$date": "2026-12-22T07:30:00Z"
+    }
+  }
+}

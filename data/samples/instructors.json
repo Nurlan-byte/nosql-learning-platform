@@ -1,0 +1,13 @@
+{
+  "_id": {
+    "$oid": "66f1a0000000000000000b01"
+  },
+  "fullName": "Marat Ospanov",
+  "email": "m.ospanov@uni.example",
+  "department": "Computer Engineering",
+  "position": "senior_lecturer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-08-18T06:30:00Z"
+  }
+}
